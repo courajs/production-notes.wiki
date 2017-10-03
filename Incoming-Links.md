@@ -1,0 +1,3 @@
+This is to keep track of where I link to this wiki. Video descriptions, etc.
+
+Not _sure_ if I will do anything with this, but if I decide to move off the wiki, I'll want to make sure I set up all the proper redirects, or landing pages or whatever. It will also be useful for any temporary campaigns or appeals, so I can go back and know where to remove the mentions after its over. (like if I'm plugging an upcoming event, I can go back after the event and remove from video descriptions).
