@@ -5,10 +5,9 @@ My model for these videos are probably Gary Bernhardt's Destroy All Software scr
 I've also been live-streaming lately, but I don't advertise it widely, I just tweet and drop the link in a couple Slack channels. So, my whole audience is people who happen to be free at that moment, and are in those same communities with me. If I'm producing videos, people can watch on their own time, and share even when I'm not live. Then, I can advertise my stream _schedule_ through my channel, and maybe people will _make_ time. I really think there's room for an intermediate/advanced-focused fun & learning community. There is a _ton_ of beginner content out there, but it's important for all of us to keep learning and building.
 
 # Videos in progress
-- [[`/dev/tty`|Video: /dev/tty]]
+- [[/dev/tty|Video: tty device]]
 
 # Video ideas
-- /dev/tty
 - Walkthrough of `mkchoice`
 - cli argument parsing
   - flags before/after arguments (frustration with docker cli)
