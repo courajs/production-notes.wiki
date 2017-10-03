@@ -1,7 +1,13 @@
 # Outline
 - I want to talk about /dev/tty
-- First half - /dev device file basics
+- First half - /dev 
+  - Means this is a device file.
+  - "Everything is a file" - not literally, but great interface for anything that you need to read/write
+  - keyboards, printers, serial ports, and yes, terminals
 - Second half tty - teletypes & terminal emulators
+  - tty stands for teletype, which means about the same as terminal.
+  - Terminals used to be literal devices connected to the computer, but nowadays they're terminal emulators - I use iTerm 2.
+- So, /dev/tty is a device file you can use to interact with the terminal.
 - To show why this is useful, let's talk about interactive vs non-interactive programs
   - interactive - git add -p
     - add to start and end of file
