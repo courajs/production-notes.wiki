@@ -21,10 +21,9 @@
 - different processes have different ttys, (show multiple termninal windows)
 - but some processes don't have a tty (browser, daemons, detached processes)
   - how to handle it.
-- examples of usage - mkchoice, selecta, (not bower)
+- I'd like to leave you with a couple full-featured usage examples, so you can explore more on your own.
   - mkchoice: https://github.com/courajs/mkchoice/blob/9ac6d84a6255eabfbabc8c527205aaf40e40c819/bin/mkchoice.js#L20
   - selecta: https://github.com/garybernhardt/selecta/blob/96df2e984a341d4d103536b7467603f880d6537f/selecta#L796
-  - bower, an example of not using it: https://github.com/bower/bower/blob/d405917b4a6efdeeb24a2087680fd4163896ab8e/lib/config.js#L27
 
 # Notes from first run-through
 - Definitely rambled about device files & ttys
