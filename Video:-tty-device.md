@@ -1,5 +1,5 @@
 # Outline
-- I want to talk about /dev/tty
+- Hello everybody! I'd like to tell you about /dev/tty
 - First half - /dev 
   - Means this is a device file.
   - "Everything is a file" - not literally, but great interface for anything that you need to read/write
